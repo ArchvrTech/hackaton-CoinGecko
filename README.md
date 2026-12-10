@@ -14,11 +14,11 @@ Built for the **Superteam × CoinGecko "Long Tail" hackathon** (AI Agents track)
 
 Dashboard showing the live brief generated 2026-12-10 05:49 UTC (16 pools screened: 1 vetted, 2 to watch, 13 rejected):
 
-![Dashboard — top of the daily brief, with the vetted TWO / SOL card](screenshots/dashboard.png)
+![Dashboard — top of the daily brief, with the vetted TWO / SOL card](screenshots/IMG-20261210-WA0735.jpg)
 
 Full page — vetted card, both watchlist cards (COOK / USDC, CCAT / WBTC), and rejected pools with their reasons:
 
-![Dashboard — vetted, watchlist and rejected cards](screenshots/dashboard-vetted.png)
+![Dashboard — vetted, watchlist and rejected cards](screenshots/IMG-20261210-WA7978.jpg)
 
 ---
 
@@ -194,8 +194,8 @@ The research behind these choices — live `curl` probes of every endpoint with 
 │   ├── coingecko-endpoints.md  # live endpoint research (what works without a key)
 │   └── samples/              # raw JSON responses from the live probes
 └── screenshots/
-    ├── dashboard.png         # dashboard, top of the live brief
-    └── dashboard-vetted.png  # dashboard, vetted + watchlist + rejected cards
+    ├── IMG-20261210-WA0735.jpg  # dashboard, top of the live brief
+    └── IMG-20261210-WA7978.jpg  # dashboard, vetted + watchlist + rejected cards
 ```
 
 The dashboard server (`src/server.ts`) is deliberately tiny: it serves `public/` plus two JSON endpoints — `GET /api/latest` (newest brief, 404 with a hint to run `npm run scout` if none exists) and `GET /api/briefs` (list of brief files, newest first).
