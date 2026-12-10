@@ -14,11 +14,11 @@ Built for the **Superteam × CoinGecko "Long Tail" hackathon** (AI Agents track)
 
 Dashboard showing the live brief generated 2026-12-10 05:49 UTC (16 pools screened: 1 vetted, 2 to watch, 13 rejected):
 
-![Dashboard — top of the daily brief, with the vetted TWO / SOL card](screenshots/IMG-20261210-WA0735.jpg)
+![Dashboard — top of the daily brief, with the vetted TWO / SOL card](screenshots/dashboard.png)
 
 Full page — vetted card, both watchlist cards (COOK / USDC, CCAT / WBTC), and rejected pools with their reasons:
 
-![Dashboard — vetted, watchlist and rejected cards](screenshots/IMG-20261210-WA7978.jpg)
+![Dashboard — vetted, watchlist and rejected cards](screenshots/dashboard-vetted.png)
 
 ---
 
