@@ -194,8 +194,8 @@ The research behind these choices — live `curl` probes of every endpoint with 
 │   ├── coingecko-endpoints.md  # live endpoint research (what works without a key)
 │   └── samples/              # raw JSON responses from the live probes
 └── screenshots/
-    ├── IMG-20261210-WA0735.jpg  # dashboard, top of the live brief
-    └── IMG-20261210-WA7978.jpg  # dashboard, vetted + watchlist + rejected cards
+    ├── dashboard.png         # dashboard, top of the live brief
+    └── dashboard-vetted.png  # dashboard, vetted + watchlist + rejected cards
 ```
 
 The dashboard server (`src/server.ts`) is deliberately tiny: it serves `public/` plus two JSON endpoints — `GET /api/latest` (newest brief, 404 with a hint to run `npm run scout` if none exists) and `GET /api/briefs` (list of brief files, newest first).
