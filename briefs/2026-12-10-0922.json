@@ -1,0 +1,318 @@
+{
+  "generated_at": "2026-12-10T09:22:48.265Z",
+  "source": "CoinGecko Pro API (pro-api.coingecko.com, onchain)",
+  "screened": 16,
+  "passed": [
+    {
+      "base_symbol": "TWO",
+      "quote_symbol": "SOL",
+      "name": "TWO / SOL",
+      "pool_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "liquidity_usd": 78668.9747,
+      "volume_24h_usd": 3532098.42677161,
+      "price_usd": 0.0010582312349447303,
+      "pool_created_at": "2026-12-09T12:10:13Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "reasons": [
+        "pool age 21h (within 24h window, ≥ 1h)",
+        "liquidity $78,669 ≥ $10,000",
+        "buy ratio 55% (buys 43408, sells 35119)",
+        "12333 unique traders in 24h (≥ 50)",
+        "FDV $1,016,578 within $10,000–$5,000,000 band",
+        "mint authority revoked",
+        "freeze authority revoked",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 78.7012987012987",
+        "note: developer holds 0.0%"
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "base_symbol": "MIHao",
+      "quote_symbol": "SOL",
+      "name": "MIHao / SOL",
+      "pool_address": "GAXgbZqckNSKybSvMAV7sUhdAjnMvveszu4oZdP7CAic",
+      "liquidity_usd": 1334.62610980797,
+      "volume_24h_usd": 8.919085023,
+      "price_usd": 0.000003030312097241053,
+      "pool_created_at": "2026-12-10T09:22:21Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/GAXgbZqckNSKybSvMAV7sUhdAjnMvveszu4oZdP7CAic",
+      "reasons": [
+        "liquidity $1,335 ≥ $1,000",
+        "mint authority revoked",
+        "freeze authority revoked",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)"
+      ]
+    },
+    {
+      "base_symbol": "NEURABOOK",
+      "quote_symbol": "SOL",
+      "name": "NEURABOOK / SOL",
+      "pool_address": "B1TAhZyBtN8VewufXareRemoL9Wxp94DEdecjogtCXvt",
+      "liquidity_usd": 12575.8958,
+      "volume_24h_usd": 3289.4215717329,
+      "price_usd": 0.00006612795632994702,
+      "pool_created_at": "2026-12-10T09:22:14Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/B1TAhZyBtN8VewufXareRemoL9Wxp94DEdecjogtCXvt",
+      "reasons": [
+        "liquidity $12,576 ≥ $1,000",
+        "mint authority revoked",
+        "freeze authority revoked",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)"
+      ]
+    },
+    {
+      "base_symbol": "GOOPER",
+      "quote_symbol": "SOL",
+      "name": "GOOPER / SOL",
+      "pool_address": "3e56zGoe9BcFHokcTfPtKGKAoLBBdxXXf5awgr2pgo9P",
+      "liquidity_usd": 1335.6653,
+      "volume_24h_usd": 16.5816626189,
+      "price_usd": 0.00000125479383947068,
+      "pool_created_at": "2026-12-10T09:22:09Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/3e56zGoe9BcFHokcTfPtKGKAoLBBdxXXf5awgr2pgo9P",
+      "reasons": [
+        "liquidity $1,336 ≥ $1,000",
+        "mint authority revoked",
+        "freeze authority revoked",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)"
+      ]
+    },
+    {
+      "base_symbol": "Chicken",
+      "quote_symbol": "SOL",
+      "name": "Chicken / SOL",
+      "pool_address": "BfUrvr9w4yGVZ4AWs1zdjM99P7KfCZ5UzdrKqCG6iqYd",
+      "liquidity_usd": 2785.962,
+      "volume_24h_usd": 5934.9760417088,
+      "price_usd": 0.000003029418180759846,
+      "pool_created_at": "2026-12-10T09:22:05Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/BfUrvr9w4yGVZ4AWs1zdjM99P7KfCZ5UzdrKqCG6iqYd",
+      "reasons": [
+        "liquidity $2,786 ≥ $1,000",
+        "mint authority revoked",
+        "freeze authority revoked",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)"
+      ]
+    },
+    {
+      "base_symbol": "MAN",
+      "quote_symbol": "SPCX",
+      "name": "MAN / SPCX",
+      "pool_address": "H5CMGUtkKuBKtJuMFuHNLuCNnUWyJRzdDyXadCdFN8Vu",
+      "liquidity_usd": 3144.7983,
+      "volume_24h_usd": 498.564190404,
+      "price_usd": 0.000004047542857545893,
+      "pool_created_at": "2026-12-10T09:22:03Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/H5CMGUtkKuBKtJuMFuHNLuCNnUWyJRzdDyXadCdFN8Vu",
+      "reasons": [
+        "liquidity $3,145 ≥ $1,000",
+        "note: mint authority unknown",
+        "note: freeze authority unknown",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)"
+      ]
+    },
+    {
+      "base_symbol": "wind",
+      "quote_symbol": "SOL",
+      "name": "wind / SOL",
+      "pool_address": "3agwYGyKrf2sWHbiAkova93EFKTD2iZNuy4mUzgNETU1",
+      "liquidity_usd": 1940.0572,
+      "volume_24h_usd": 55.4466602812,
+      "price_usd": 0.0000024671497201707847,
+      "pool_created_at": "2026-12-10T09:22:01Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/3agwYGyKrf2sWHbiAkova93EFKTD2iZNuy4mUzgNETU1",
+      "reasons": [
+        "liquidity $1,940 ≥ $1,000",
+        "mint authority revoked",
+        "freeze authority revoked",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)"
+      ]
+    }
+  ],
+  "failed": [
+    {
+      "base_symbol": "NEURABOOK",
+      "quote_symbol": "SOL",
+      "name": "NEURABOOK / SOL",
+      "pool_address": "BVJ4NPs3fJjaTuhhVT9fxnoFJGwnD4DYAAvd8Zra8Fjw",
+      "liquidity_usd": 0.0914070537628739,
+      "volume_24h_usd": 0.02598797228,
+      "price_usd": 0.00007194520847864426,
+      "pool_created_at": "2026-12-10T09:22:14Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/BVJ4NPs3fJjaTuhhVT9fxnoFJGwnD4DYAAvd8Zra8Fjw",
+      "reasons": [
+        "liquidity $0 < $1,000 watch floor",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)"
+      ]
+    },
+    {
+      "base_symbol": "NEURABOOK",
+      "quote_symbol": "SOL",
+      "name": "NEURABOOK / SOL",
+      "pool_address": "5d3AuDadFE59p8B3xdMm9SNXuRfWotdYVMmbqhAiuWAA",
+      "liquidity_usd": 0.1194812365265,
+      "volume_24h_usd": 0.02976200222,
+      "price_usd": 1.4918371444557354e-10,
+      "pool_created_at": "2026-12-10T09:22:14Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/5d3AuDadFE59p8B3xdMm9SNXuRfWotdYVMmbqhAiuWAA",
+      "reasons": [
+        "liquidity $0 < $1,000 watch floor",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)"
+      ]
+    },
+    {
+      "base_symbol": "CLAUDIA",
+      "quote_symbol": "SOL",
+      "name": "CLAUDIA / SOL",
+      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "liquidity_usd": 515641.7271,
+      "volume_24h_usd": 1127828.6647776,
+      "price_usd": 0.01223517611482194,
+      "pool_created_at": "2026-10-07T01:44:30Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "reasons": [
+        "pool 1544h old (> 24h) — no longer new",
+        "buy ratio 51% < 55% (buys 5153, sells 4923)",
+        "FDV $11,577,062 above $5,000,000 cap",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 93.24675324675324",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "LDR",
+      "quote_symbol": "SOL",
+      "name": "LDR / SOL",
+      "pool_address": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "liquidity_usd": 22919.2276,
+      "volume_24h_usd": 622785.743986935,
+      "price_usd": 0.0001108432860405405,
+      "pool_created_at": "2026-12-09T05:45:26Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "reasons": [
+        "pool 28h old (> 24h) — no longer new",
+        "buy ratio 54% < 55% (buys 7207, sells 6208)",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 71.42857142857143",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "TripleT",
+      "quote_symbol": "SOL",
+      "name": "TripleT / SOL",
+      "pool_address": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "liquidity_usd": 282434.2161,
+      "volume_24h_usd": 714589.864745273,
+      "price_usd": 0.0024219678294983065,
+      "pool_created_at": "2026-02-24T08:43:46Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "reasons": [
+        "pool 6937h old (> 24h) — no longer new",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 82.28230519480519",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "SI",
+      "quote_symbol": "NVDAx",
+      "name": "SI / NVDAx",
+      "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "liquidity_usd": 479068.6849,
+      "volume_24h_usd": 344959.844300103,
+      "price_usd": 0.01628628775331392,
+      "pool_created_at": "2026-09-21T15:45:01Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "reasons": [
+        "pool 1914h old (> 24h) — no longer new",
+        "buy ratio 52% < 55% (buys 724, sells 663)",
+        "FDV $16,184,713 above $5,000,000 cap",
+        "note: mint authority unknown",
+        "note: freeze authority unknown",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 75.22538961038961"
+      ]
+    },
+    {
+      "base_symbol": "mihao",
+      "quote_symbol": "SOL",
+      "name": "mihao / SOL",
+      "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "liquidity_usd": 193999.8119,
+      "volume_24h_usd": 376725.704179861,
+      "price_usd": 0.002600674964474672,
+      "pool_created_at": "2026-10-25T16:43:15Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "reasons": [
+        "pool 1097h old (> 24h) — no longer new",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 85.68386363636364",
+        "note: developer holds 3.5%"
+      ]
+    },
+    {
+      "base_symbol": "STONK",
+      "quote_symbol": "SOL",
+      "name": "STONK / SOL",
+      "pool_address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "liquidity_usd": 1002810.5662,
+      "volume_24h_usd": 1508915.38094042,
+      "price_usd": 0.06213090443787283,
+      "pool_created_at": "2026-08-05T03:58:13Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "reasons": [
+        "pool 3053h old (> 24h) — no longer new",
+        "buy ratio 43% < 55% (buys 2195, sells 2919)",
+        "FDV $47,117,871 above $5,000,000 cap",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 90.64935064935065",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "Punch",
+      "quote_symbol": "SOL",
+      "name": "Punch / SOL",
+      "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "liquidity_usd": 129311.8128,
+      "volume_24h_usd": 405854.530100937,
+      "price_usd": 0.00040078947086958684,
+      "pool_created_at": "2026-02-05T09:01:05Z",
+      "coingecko_url": "https://www.coingecko.com/en/pools/solana/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "reasons": [
+        "pool 7392h old (> 24h) — no longer new",
+        "buy ratio 53% < 55% (buys 2862, sells 2576)",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 76.44465584415585",
+        "note: developer holds 0.0%"
+      ]
+    }
+  ],
+  "notes": [
+    "Source: CoinGecko Pro API (pro-api.coingecko.com, onchain).",
+    "Vetted = full strict screen (age 1-24h, liquidity, traders, buy ratio, FDV band, security). Watchlist = fresh pools passing the security-only screen — worth watching, not vetted.",
+    "Scores and labels are computed by this scout, not CoinGecko fields.",
+    "Not investment advice — verify every pool at its linked source before acting.",
+    "Only the 8 newest pools were screened (rate-limit budget); 12 more were returned on page 1.",
+    "Only the top 8 trending pools were screened (rate-limit budget)."
+  ]
+}

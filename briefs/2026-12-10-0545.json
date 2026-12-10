@@ -1,0 +1,231 @@
+{
+  "generated_at": "2026-12-10T05:45:45.590Z",
+  "source": "GeckoTerminal (api.geckoterminal.com, CoinGecko onchain data, no key)",
+  "screened": 10,
+  "passed": [],
+  "failed": [
+    {
+      "base_symbol": "speedrun",
+      "quote_symbol": "SOL",
+      "name": "speedrun / SOL",
+      "pool_address": "Haan7iAVxjy2By2uomihTG9yu1sM44p9LQPHNDffKurt",
+      "liquidity_usd": 14.0981166984594,
+      "volume_24h_usd": 1.0937755753,
+      "price_usd": 9.081081039393987e-8,
+      "pool_created_at": "2026-12-10T05:43:27Z",
+      "coingecko_url": "https://www.geckoterminal.com/solana/pools/Haan7iAVxjy2By2uomihTG9yu1sM44p9LQPHNDffKurt",
+      "reasons": [
+        "pool only 1m old (< 1h minimum) — too new to judge",
+        "liquidity $14 < minimum $10,000",
+        "buy ratio 0% < 55% (buys 0, sells 1)",
+        "only 1 unique traders in 24h (< 50)",
+        "FDV $182 below $10,000 floor",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 19.74025974025974",
+        "note: developer holds 0.3%"
+      ]
+    },
+    {
+      "base_symbol": "Starknet",
+      "quote_symbol": "SOL",
+      "name": "Starknet / SOL",
+      "pool_address": "TyU2Jj5Z2JtYfh7tvrjnNtiXcYeE75v11tgLxhdtSmJ",
+      "liquidity_usd": 0.0109209245796939,
+      "volume_24h_usd": 0.003642516147,
+      "price_usd": 0.00000937034347012727,
+      "pool_created_at": "2026-12-10T05:43:26Z",
+      "coingecko_url": "https://www.geckoterminal.com/solana/pools/TyU2Jj5Z2JtYfh7tvrjnNtiXcYeE75v11tgLxhdtSmJ",
+      "reasons": [
+        "pool only 1m old (< 1h minimum) — too new to judge",
+        "liquidity $0 < minimum $10,000",
+        "only 1 unique traders in 24h (< 50)",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 22.857142857142858",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "$Dodgy",
+      "quote_symbol": "SOL",
+      "name": "$Dodgy / SOL",
+      "pool_address": "7vdpp7UN3SrQcy8tCq1jhQqYfoR1bdVhWVxi856my7fg",
+      "liquidity_usd": null,
+      "volume_24h_usd": 3.0030759013,
+      "price_usd": 0.000002299841689355244,
+      "pool_created_at": "2026-12-10T05:43:24Z",
+      "coingecko_url": "https://www.geckoterminal.com/solana/pools/7vdpp7UN3SrQcy8tCq1jhQqYfoR1bdVhWVxi856my7fg",
+      "reasons": [
+        "pool only 1m old (< 1h minimum) — too new to judge",
+        "liquidity unknown (reserve_in_usd missing)",
+        "only 1 unique traders in 24h (< 50)",
+        "FDV $4,600 below $10,000 floor",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 19.74025974025974",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "TOAD",
+      "quote_symbol": "SOL",
+      "name": "TOAD / SOL",
+      "pool_address": "2yT5TeaFdyUu1J3ZTR8w8GQfH6yvCnmPwmbF8vU1JgDz",
+      "liquidity_usd": 1375.63271618305,
+      "volume_24h_usd": 4.7770598163,
+      "price_usd": 0.0000017365773079998125,
+      "pool_created_at": "2026-12-10T05:43:18Z",
+      "coingecko_url": "https://www.geckoterminal.com/solana/pools/2yT5TeaFdyUu1J3ZTR8w8GQfH6yvCnmPwmbF8vU1JgDz",
+      "reasons": [
+        "pool only 2m old (< 1h minimum) — too new to judge",
+        "liquidity $1,376 < minimum $10,000",
+        "buy ratio 0% < 55% (buys 0, sells 2)",
+        "only 1 unique traders in 24h (< 50)",
+        "FDV $2,432 below $10,000 floor",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 35.064935064935064",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "1M",
+      "quote_symbol": "SOL",
+      "name": "1M / SOL",
+      "pool_address": "2GU8PqnjJzzrNJdEFtga17dx7TFNne4BQTJLZJFkpNQB",
+      "liquidity_usd": 1523.64902559278,
+      "volume_24h_usd": 118.8644474369,
+      "price_usd": 0.000001928680900357801,
+      "pool_created_at": "2026-12-10T05:43:18Z",
+      "coingecko_url": "https://www.geckoterminal.com/solana/pools/2GU8PqnjJzzrNJdEFtga17dx7TFNne4BQTJLZJFkpNQB",
+      "reasons": [
+        "pool only 2m old (< 1h minimum) — too new to judge",
+        "liquidity $1,524 < minimum $10,000",
+        "buy ratio 0% < 55% (buys 0, sells 1)",
+        "only 1 unique traders in 24h (< 50)",
+        "FDV $1,929 below $10,000 floor",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 19.74025974025974",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "WTF",
+      "quote_symbol": "SOL",
+      "name": "WTF / SOL",
+      "pool_address": "84djUpoJiyEfGJRP91WSEw6M9YCZQjT4N49gZ4Ym2qX3",
+      "liquidity_usd": 925.723079497982,
+      "volume_24h_usd": 0.6646112836,
+      "price_usd": 0.0000010741581967839608,
+      "pool_created_at": "2026-12-10T05:43:15Z",
+      "coingecko_url": "https://www.geckoterminal.com/solana/pools/84djUpoJiyEfGJRP91WSEw6M9YCZQjT4N49gZ4Ym2qX3",
+      "reasons": [
+        "pool only 2m old (< 1h minimum) — too new to judge",
+        "liquidity $926 < minimum $10,000",
+        "buy ratio 0% < 55% (buys 0, sells 1)",
+        "only 1 unique traders in 24h (< 50)",
+        "FDV $3,412 below $10,000 floor",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 19.74025974025974",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "TOAD",
+      "quote_symbol": "SOL",
+      "name": "TOAD / SOL",
+      "pool_address": "C4YcfngWKRXr4CGNBDXMbvfoKvi7Rb31GAfJk6mZRzkE",
+      "liquidity_usd": 1767.02698697712,
+      "volume_24h_usd": 1.042961927,
+      "price_usd": 0.000002331885221279662,
+      "pool_created_at": "2026-12-10T05:43:05Z",
+      "coingecko_url": "https://www.geckoterminal.com/solana/pools/C4YcfngWKRXr4CGNBDXMbvfoKvi7Rb31GAfJk6mZRzkE",
+      "reasons": [
+        "pool only 2m old (< 1h minimum) — too new to judge",
+        "liquidity $1,767 < minimum $10,000",
+        "only 1 unique traders in 24h (< 50)",
+        "FDV $4,034 below $10,000 floor",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 19.74025974025974",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "Mousley",
+      "quote_symbol": "SOL",
+      "name": "Mousley / SOL",
+      "pool_address": "6vmqjy3CmQYMRRQUSGsk9xtWMmzVq91r3Q8nEB2rvdG1",
+      "liquidity_usd": 2374.10295831837,
+      "volume_24h_usd": 45.0142779502,
+      "price_usd": 0.000002742981434532915,
+      "pool_created_at": "2026-12-10T05:43:08Z",
+      "coingecko_url": "https://www.geckoterminal.com/solana/pools/6vmqjy3CmQYMRRQUSGsk9xtWMmzVq91r3Q8nEB2rvdG1",
+      "reasons": [
+        "pool only 2m old (< 1h minimum) — too new to judge",
+        "liquidity $2,374 < minimum $10,000",
+        "buy ratio 0% < 55% (buys 0, sells 1)",
+        "only 1 unique traders in 24h (< 50)",
+        "FDV $3,381 below $10,000 floor",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 21.818181818181817",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "TRUMPAID",
+      "quote_symbol": "SOL",
+      "name": "TRUMPAID / SOL",
+      "pool_address": "ART3kpcAeKy2dYhbe4myjFf1SvGURb3Vqg4UeDiVwzYS",
+      "liquidity_usd": 730.818348482436,
+      "volume_24h_usd": 0.04426647191,
+      "price_usd": 9.127446654707247e-7,
+      "pool_created_at": "2026-12-10T05:43:10Z",
+      "coingecko_url": "https://www.geckoterminal.com/solana/pools/ART3kpcAeKy2dYhbe4myjFf1SvGURb3Vqg4UeDiVwzYS",
+      "reasons": [
+        "pool only 2m old (< 1h minimum) — too new to judge",
+        "liquidity $731 < minimum $10,000",
+        "buy ratio 0% < 55% (buys 0, sells 1)",
+        "only 1 unique traders in 24h (< 50)",
+        "FDV $1,829 below $10,000 floor",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 35.064935064935064",
+        "note: developer holds 0.0%"
+      ]
+    },
+    {
+      "base_symbol": "TOAD",
+      "quote_symbol": "SOL",
+      "name": "TOAD / SOL",
+      "pool_address": "89eUgm91Y66CHatuoT6Ci9MmpzDAfcRudRp1kUkxk4yu",
+      "liquidity_usd": 1589.7303,
+      "volume_24h_usd": 4.0402702733,
+      "price_usd": 3.495727383057488e-7,
+      "pool_created_at": "2026-12-10T05:43:00Z",
+      "coingecko_url": "https://www.geckoterminal.com/solana/pools/89eUgm91Y66CHatuoT6Ci9MmpzDAfcRudRp1kUkxk4yu",
+      "reasons": [
+        "pool only 2m old (< 1h minimum) — too new to judge",
+        "liquidity $1,590 < minimum $10,000",
+        "buy ratio 50% < 55% (buys 1, sells 1)",
+        "only 2 unique traders in 24h (< 50)",
+        "FDV $4,011 below $10,000 floor",
+        "note: honeypot status unknown",
+        "note: top-10 holder share not yet indexed (unknown)",
+        "note: gt_score 19.74025974025974",
+        "note: developer holds 0.0%"
+      ]
+    }
+  ],
+  "notes": [
+    "Source: GeckoTerminal (api.geckoterminal.com, CoinGecko onchain data, no key).",
+    "Scores and labels are computed by this scout, not CoinGecko fields.",
+    "Not investment advice — verify every pool at its linked source before acting.",
+    "No pools in the 1-24h window were found in the pages fetched — screening the newest pools instead (they fail the minimum-age check).",
+    "Only the 10 newest pools were enriched/screened (rate-limit budget); 110 more were returned on page 1."
+  ]
+}
